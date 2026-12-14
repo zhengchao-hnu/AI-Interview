@@ -1,0 +1,67 @@
+# 基础风格参考 Google；以下配置按项目要求调整：
+# - 一行最多 120 字符
+# - 使用 UTF-8 源文件编码
+# - 空格缩进，每层 4 个空格
+# - if / else 分支即使只有一行也加大括号
+BasedOnStyle: Google
+
+# 字符宽度：图中要求一行最多 120 个字符
+ColumnLimit: 120
+
+# 源文件编码：图中要求统一使用 UTF-8（由编辑器 / .editorconfig 控制，clang-format 无 Encoding 选项）
+
+# 缩进：图中要求用空格缩进，每层 4 个空格
+UseTab: Never
+TabWidth: 4
+IndentWidth: 4
+ContinuationIndentWidth: 4
+AccessModifierOffset: -4
+
+# 大括号：图中要求 if / else 分支即使只有一行也加大括号
+AllowShortBlocksOnASingleLine: Never
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortCaseLabelsOnASingleLine: false
+
+# 函数参数过长时按参数换行，避免横向滚动查找右括号
+BinPackParameters: false
+BinPackArguments: false
+AllowAllParametersOfDeclarationOnNextLine: true
+
+# 指针 / 引用贴近变量名，保持常见 C++ 写法
+PointerAlignment: Left
+ReferenceAlignment: Left
+
+# 对齐与续行
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignOperands: true
+AlignTrailingComments: true
+BreakBeforeBinaryOperators: None
+BreakBeforeBraces: Attach
+BreakInheritanceList: BeforeComma
+Cpp11BracedListStyle: true
+
+# 头文件排序
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+
+# 其他常见格式化规则
+SpaceBeforeParens: ControlStatements
+SpaceAfterCStyleCast: false
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeSquareBrackets: false
+SpacesInAngles: Never
+SpacesInContainerLiterals: false
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceInEmptyBlock: false
+SpaceInEmptyParentheses: false
+AlwaysBreakAfterDefinitionReturnType: None
+PenaltyBreakBeforeFirstCallParameter: 1
+ReflowComments: true
+BreakConstructorInitializers: BeforeComma
+RemoveSemicolon: false
+FixNamespaceComments: true
