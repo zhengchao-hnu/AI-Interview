@@ -13,8 +13,6 @@
 * **职责分离与状态不变量保护**：`InterviewSession` 专注维护会话状态（题号推进、分数累加、单次追问缓存消费、跨平台线程安全时间戳），不掺杂任何外部调用。
 * **现代 C++17 实践**：全面采用 **PImpl 编译防火墙**（隐藏实现细节、禁用拷贝、开启 `noexcept` 移动语义，配套编译期 `static_assert` 校验）与 Sink 参数移动语义优化。
 
-> 详细架构推演与面试复盘笔记见：[docs/core-architecture-ioc-di.md](docs/core-architecture-ioc-di.md)
-
 ---
 
 ## 目录结构
