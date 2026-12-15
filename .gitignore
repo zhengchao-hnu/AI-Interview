@@ -1,0 +1,46 @@
+# CMake & Build artifacts
+build/
+cmake-build-*/
+out/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+compile_commands.json
+vcpkg_installed/
+_CPack_Packages/
+
+# Compiled binaries & libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IDE & Editor local files
+.vscode/
+.idea/
+.cache/
+.clangd/
+
+# Environment & Local configs / secrets
+.env
+.env.*
+*.local.env
+config/app.local.env
+config/local.json
+
+# Runtime outputs, reports & logs
+reports/
+*_interview_report.json
+*.log
+*.wav
+*.pcm
+*.mp3
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
