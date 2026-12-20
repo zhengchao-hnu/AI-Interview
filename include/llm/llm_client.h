@@ -8,12 +8,11 @@
 
 namespace interview {
 namespace llm {
-namespace {
+
 struct LLMMessage {
     std::string role;
     std::string content;
 };
-}  // namespace
 
 /**
  * @brief 大模型客户端抽象接口
