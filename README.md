@@ -65,7 +65,8 @@ ai-interview/
 ├── .clang-format                     # 代码风格配置（Google 派生，4 空格，120 列）
 ├── .clangd                           # clangd 语言服务编译标志（含 vcpkg 头文件路径）
 ├── CMakeLists.txt                    # 顶层 CMake 构建配置
-└── CMakePresets.json                 # 绑定 vcpkg toolchain 的标准构建/测试预设
+├── CMakePresets.json                 # 绑定 vcpkg toolchain 的标准构建/测试预设
+└── vcpkg.json                        # vcpkg Manifest 依赖清单（curl、nlohmann-json）
 ```
 
 ---

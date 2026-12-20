@@ -13,7 +13,7 @@ AI-Interview 是一个基于 **C++17 / CMake (>= 3.21) / CTest / vcpkg (`curl`, 
 - `src/app/`: 可执行入口 `ai_interview_cli`（`main.cpp`、`CMakeLists.txt`）
 - `tests/`: 离线单元测试（`test_interview_session.cpp`、`test_llm_module.cpp`、`CMakeLists.txt`）
 - `docs/`: 架构设计与工程笔记（`core-architecture-ioc-di.md`）
-- `CMakeLists.txt`, `CMakePresets.json`, `.clang-format`, `.clangd`: 顶层构建配置、vcpkg preset、代码风格与 clangd 头文件路径配置
+- `CMakeLists.txt`, `CMakePresets.json`, `vcpkg.json`, `.clang-format`, `.clangd`: 顶层构建配置、vcpkg preset 与依赖清单、代码风格与 clangd 头文件路径配置
 - `build/`, `vcpkg_installed/`, `reports/`, `.cache/`: 构建产物、依赖安装目录、运行报告与缓存（**不要扫描或读取**）
 
 # 常用命令
