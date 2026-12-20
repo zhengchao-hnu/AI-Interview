@@ -2,8 +2,11 @@ find_package(CURL REQUIRED)
 find_package(nlohmann_json CONFIG REQUIRED)
 
 add_library(ai_interview_llm
+    llm_answer_evaluator.cpp
     llm_client.cpp
+    llm_question_generator.cpp
     llm_response_parser.cpp
+    llm_summary_generator.cpp
 )
 
 target_include_directories(ai_interview_llm
