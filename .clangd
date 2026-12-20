@@ -1,4 +1,5 @@
 CompileFlags:
   Add:
     - -I/home/ubuntu/camp/projects/ai-interview/include
+    - -isystem/home/ubuntu/tools/vcpkg/installed/x64-linux/include
     - -std=c++17
