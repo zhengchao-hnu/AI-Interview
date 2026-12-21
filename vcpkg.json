@@ -3,6 +3,10 @@
   "version-string": "0.1.0",
   "dependencies": [
     "curl",
-    "nlohmann-json"
+    "nlohmann-json",
+    {
+      "name": "podofo",
+      "default-features": true
+    }
   ]
 }

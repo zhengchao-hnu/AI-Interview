@@ -46,3 +46,21 @@ else()
 endif()
 
 add_test(NAME test_report_module COMMAND test_report_module)
+
+add_executable(test_pdf_module
+    test_pdf_module.cpp
+)
+
+target_link_libraries(test_pdf_module
+    PRIVATE
+        ai_interview_core
+        ai_interview_pdf
+)
+
+if(MSVC)
+    target_compile_options(test_pdf_module PRIVATE /W4 /permissive- /utf-8)
+else()
+    target_compile_options(test_pdf_module PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+
+add_test(NAME test_pdf_module COMMAND test_pdf_module)
