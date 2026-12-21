@@ -1,6 +1,7 @@
 add_library(ai_interview_core
     interview_session.cpp
     interview_orchestrator.cpp
+    report_builder.cpp
 )
 
 target_include_directories(ai_interview_core

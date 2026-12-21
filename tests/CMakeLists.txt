@@ -25,3 +25,24 @@ else()
 endif()
 
 add_test(NAME test_llm_module COMMAND test_llm_module)
+
+find_package(nlohmann_json CONFIG REQUIRED)
+
+add_executable(test_report_module
+    test_report_module.cpp
+)
+
+target_link_libraries(test_report_module
+    PRIVATE
+        ai_interview_core
+        ai_interview_report
+        nlohmann_json::nlohmann_json
+)
+
+if(MSVC)
+    target_compile_options(test_report_module PRIVATE /W4 /permissive- /utf-8)
+else()
+    target_compile_options(test_report_module PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+
+add_test(NAME test_report_module COMMAND test_report_module)
