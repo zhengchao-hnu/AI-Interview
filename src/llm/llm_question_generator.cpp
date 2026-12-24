@@ -17,7 +17,8 @@ namespace {
  * @return 系统提示词
  */
 std::string BuildQuestionSystemPrompt(int min_questions) {
-    return "你是一位资深 C++ 技术面试官。请生成至少 " + std::to_string(min_questions) +
+    return "你是一位资深 C++ 技术面试官。请生成 " + std::to_string(min_questions) + " 至 " +
+           std::to_string(min_questions + 3) +
            " 个技术面试问题，并只返回 JSON 数组。"
            "每个问题包含 question、category、level、key_points、expected_keywords 字段。";
 }
@@ -89,7 +90,7 @@ LLMQuestionGenerator::LLMQuestionGenerator(LLMQuestionGenerator&&) noexcept = de
 LLMQuestionGenerator& LLMQuestionGenerator::operator=(LLMQuestionGenerator&&) noexcept = default;
 
 std::vector<core::InterviewQuestion> LLMQuestionGenerator::GenerateFromResume(const std::string& resume_text,
-                                                                                int min_questions) {
+                                                                              int min_questions) {
     if (!pimpl_) {
         throw std::logic_error("LLMQuestionGenerator used after move.");
     }
