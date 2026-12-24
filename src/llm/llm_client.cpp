@@ -252,7 +252,7 @@ private:
     LLMConfig config_;
 };
 
-OpenAICompatibleLLMClient::OpenAICompatibleLLMClient(LLMConfig& llm_config)
+OpenAICompatibleLLMClient::OpenAICompatibleLLMClient(const LLMConfig& llm_config)
     : pimpl_(std::make_unique<Impl>(llm_config)) {}
 
 OpenAICompatibleLLMClient::~OpenAICompatibleLLMClient() = default;

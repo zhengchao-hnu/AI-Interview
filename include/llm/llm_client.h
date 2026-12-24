@@ -33,7 +33,11 @@ public:
  */
 class OpenAICompatibleLLMClient final : public LLMClient {
 public:
-    explicit OpenAICompatibleLLMClient(LLMConfig& llm_config);
+    /**
+     * @brief 构造 OpenAI 兼容大模型客户端
+     * @param llm_config 大模型连接与推理参数配置（内部按值保存）
+     */
+    explicit OpenAICompatibleLLMClient(const LLMConfig& llm_config);
     ~OpenAICompatibleLLMClient() override;
 
     OpenAICompatibleLLMClient(const OpenAICompatibleLLMClient&) = delete;
