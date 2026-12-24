@@ -1,10 +1,20 @@
 add_executable(ai_interview_cli
     main.cpp
+    cli_app.cpp
+)
+
+target_include_directories(ai_interview_cli
+    PRIVATE
+        ${PROJECT_SOURCE_DIR}/include
 )
 
 target_link_libraries(ai_interview_cli
     PRIVATE
+        ai_interview_config
         ai_interview_core
+        ai_interview_pdf
+        ai_interview_llm
+        ai_interview_report
 )
 
 target_compile_features(ai_interview_cli
