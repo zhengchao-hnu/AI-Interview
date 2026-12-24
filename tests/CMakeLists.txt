@@ -64,3 +64,30 @@ else()
 endif()
 
 add_test(NAME test_pdf_module COMMAND test_pdf_module)
+
+add_executable(test_config_module
+    test_config_module.cpp
+    ${PROJECT_SOURCE_DIR}/src/app/cli_app.cpp
+)
+
+target_include_directories(test_config_module
+    PRIVATE
+        ${PROJECT_SOURCE_DIR}/include
+)
+
+target_link_libraries(test_config_module
+    PRIVATE
+        ai_interview_config
+        ai_interview_core
+        ai_interview_pdf
+        ai_interview_llm
+        ai_interview_report
+)
+
+if(MSVC)
+    target_compile_options(test_config_module PRIVATE /W4 /permissive- /utf-8)
+else()
+    target_compile_options(test_config_module PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+
+add_test(NAME test_config_module COMMAND test_config_module)
